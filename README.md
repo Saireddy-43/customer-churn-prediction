@@ -47,13 +47,27 @@ The main objective is to identify customers who may leave and help businesses im
 
 ## 6. Model Evaluation
 
-The models were evaluated using:
+The models were evaluated using the following metrics:
 
 - Accuracy
 - Precision
 - Recall
 - F1 Score
 - Confusion Matrix
+
+### Model Comparison
+
+| Model | Accuracy | Precision | Recall | F1 Score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 80.34% | 65.30% | 55.35% | 59.91% |
+| Decision Tree | 77.15% | 58.13% | 49.73% | 53.60% |
+| SVM | 79.49% | 65.92% | 47.06% | 54.91% |
+
+### Best Performing Original Model
+
+Logistic Regression achieved the highest accuracy (80.34%), recall (55.35%) and F1 Score (59.91%) among the three original models.
+
+SVM achieved the highest precision (65.92%).
 
 ### Original vs Tuned Logistic Regression
 
@@ -64,7 +78,8 @@ The models were evaluated using:
 | Recall | 55.35% | 78.34% |
 | F1 Score | 59.91% | 61.95% |
 
-The tuned model improved Recall and F1 Score compared with the original Logistic Regression model.
+Hyperparameter tuning improved Recall and F1 Score, although Accuracy and Precision decreased.
+
 
 ## 7. Hyperparameter Tuning
 
